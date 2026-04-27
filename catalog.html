@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог кофе — Мир кофе</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог кофе</a></li>
+        </ul>
+    </nav>
+    
+    <hr>
+
+    <h1>Наш ассортимент</h1>
+
+    <div class="filter-box">
+        <label>Показать сорт: </label>
+        <select id="categoryFilter">
+            <option value="all">Все виды</option>
+            <option value="strong">Крепкий</option>
+            <option value="soft">Мягкий</option>
+        </select>
+    </div>
+
+    <br>
+
+    <div class="product-item" data-category="strong" data-name="Эспрессо" data-price="250">
+        <h2><a href="espresso.html" style="text-decoration: none; color: #222;">Эспрессо</a></h2>
+        <a href="espresso.html">
+            <img src="images/espresso.jpg" alt="Эспрессо" width="200" style="border-radius: 8px;">
+        </a>
+        <p class="short-info">Классический бодрящий напиток.</p>
+        <p>Цена: 250 руб.</p>
+        <button class="add-to-cart-btn">Добавить в корзину</button>
+        <br>
+        <a href="espresso.html" style="font-size: 14px; color: #0366d6;">Подробнее →</a>
+    </div>
+
+    <hr>
+
+    <div class="product-item" data-category="soft" data-name="Латте Макиато" data-price="450">
+        <h2><a href="latte.html" style="text-decoration: none; color: #222;">Латте Макиато</a></h2>
+        <a href="latte.html">
+            <img src="images/latte.jpg" alt="Латте" width="200" style="border-radius: 8px;">
+        </a>
+        <p class="short-info">Нежный молочный вкус.</p>
+        <p>Цена: 450 руб.</p>
+        <button class="add-to-cart-btn">Добавить в корзину</button>
+        <br>
+        <a href="latte.html" style="font-size: 14px; color: #0366d6;">Подробнее →</a>
+    </div>
+
+    <hr>
+
+    <div class="product-item" data-category="soft" data-name="Капучино" data-price="400">
+        <h2><a href="cappuccino.html" style="text-decoration: none; color: #222;">Капучино</a></h2>
+        <a href="cappuccino.html">
+            <img src="images/cappuccino.jpg" alt="Капучино" width="200" style="border-radius: 8px;">
+        </a>
+        <p class="short-info">Идеальный баланс кофе и пены.</p>
+        <p>Цена: 400 руб.</p>
+        <button class="add-to-cart-btn">Добавить в корзину</button>
+        <br>
+        <a href="cappuccino.html" style="font-size: 14px; color: #0366d6;">Подробнее →</a>
+    </div>
+
+    <br>
+
+    <div id="cart-container" style="background: #fff; padding: 15px; border: 2px solid #543824;">
+        <h2>Ваша корзина</h2>
+        <ul id="cart-items-list">
+            </ul>
+        <p id="final-price" style="font-weight: bold;">Итого: 0 руб.</p>
+        <button id="pay-btn">Оплатить</button>
+        <button id="clear-btn">Очистить корзину</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Мир кофе. Сделано с любовью.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
